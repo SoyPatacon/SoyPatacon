@@ -2,7 +2,7 @@ name: Snake
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # medianoche en Colombia
+    - cron: "0 5 * * *" # medianoche en Colombia
   workflow_dispatch:
   push:
     branches: [main]
