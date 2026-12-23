@@ -2,7 +2,7 @@
 
 <img src="Pantalla%20Entrada%20Twitch.gif" alt="Hi, I'm Patacon" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=7CC4C4&center=true&vCenter=true&width=500&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Python+Enjoyer;Desarrollo+web" alt="Estudiante de Ingeniería de Sistemas, Python y desarrollo web" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=7CC4C4&center=true&vCenter=true&width=500&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Python+Enjoyer;Desarrollo+Web;I+Love+Linux" alt="Estudiante de Ingeniería de Sistemas, Python y desarrollo web" />
 
 <br />
 
@@ -19,13 +19,13 @@
 <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" alt="Python, JavaScript, HTML, CSS, Git, GitHub y VS Code" />
 </div>
 
-### Estadísticas
+### Stats
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=SoyPatacon&theme=dark&hide_border=true&locale=es" alt="Racha de contribuciones" />
 </div>
 
-### Contribuciones
+### Contributions
 
 <div align="center">
 <picture>
