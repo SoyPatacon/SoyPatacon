@@ -22,7 +22,7 @@
 ### Stats
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=SoyPatacon&theme=dark&hide_border=true&locale=es" alt="Racha de contribuciones" />
+<img src="https://streak-stats.demolab.com?user=SoyPatacon&theme=dark&hide_border=true&locale=es&v=2" alt="Racha de contribuciones" />
 </div>
 
 ### Contributions
